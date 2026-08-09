@@ -1,160 +1,180 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Honey%20Sharma&fontSize=65&fontColor=f5c842&fontAlignY=35&desc=Co-Founder%20%40%20Throne8%20%7C%20AI-First%20Professional%20Networking&descAlignY=55&descColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,50:1a1025,100:0a0c10&height=250&section=header&text=HONEY%20SHARMA&fontSize=70&fontColor=f5c842&fontAlignY=32&animation=twinkling&fontVariant=code&desc=%3C%20Co-Founder%20%40%20Throne8%20%2F%2F%20Building%20India's%20Trust%20Layer%20%3E&descAlignY=52&descColor=b57bee" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5C842&center=true&vCenter=true&width=750&lines=Building+India's+AI-First+Networking+Platform+%F0%9F%91%91;Co-Founder+%40+Throne8+%7C+Bhopal%2C+India+%F0%9F%93%8D;MERN+%7C+NestJS+%7C+AWS+%7C+Docker+%7C+Kubernetes+%E2%98%81%EF%B8%8F;AI+%2B+Blockchain+%2B+Verified+Trust+Systems+%F0%9F%94%90;Building+in+Public+%7C+Startup+Life+%F0%9F%9A%80)](https://git.io/typing-svg)
-
-<img src="https://komarev.com/ghpvc/?username=honey9876&label=Profile%20Views&color=f5c842&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/honey9876?label=Followers&style=for-the-badge&color=f5c842" alt="Followers"/>
-<img src="https://img.shields.io/badge/LinkedIn%20Followers-7.6K-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+```ansi
+[38;5;220m┌──────────────────────────────────────────────────────────┐[0m
+[38;5;220m│[0m  [38;5;213mguest@throne8[0m:[38;5;39m~[0m$ whoami                                    [38;5;220m│[0m
+[38;5;220m│[0m  [38;5;250m>> Honey Sharma — Founder, Builder, Systems Thinker[0m         [38;5;220m│[0m
+[38;5;220m│[0m  [38;5;213mguest@throne8[0m:[38;5;39m~[0m$ status                                    [38;5;220m│[0m
+[38;5;220m│[0m  [38;5;120m>> Currently shipping Throne8 · Bhopal, IN[0m                  [38;5;220m│[0m
+[38;5;220m└──────────────────────────────────────────────────────────┘[0m
+```
 
 </div>
-
----
-
-<img align="right" alt="coding gif" width="360" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
-
-### 👑 About Me
-
-- 🏗️ **Co-Founder** at **[Throne8](https://www.throne8.com)** — India's AI-First Professional Networking Platform
-- 🤖 Building systems at the intersection of **AI, Cloud & Product-Led Growth**
-- 🔐 Focused on **Verified Trust Systems**, Signal-Based Connections & Career Outcomes
-- 🧠 Working on **Mentorship Engine** + Community-Driven Growth Platform
-- 🌐 Empowering **students, professionals & founders** through meaningful connections
-- 📰 Publisher of **TechSparks** newsletter · **1,691+ subscribers**
-- 📍 **Bhopal, Madhya Pradesh, India**
-- 🎓 **B.Tech Computer Science** · Oriental Group of Institutes
-- 💬 Ask me about **MERN Stack, NestJS, AWS, Startup Building, DevOps**
-- ⚡ Fun fact: I ship faster than I sleep 😄
-- 📫 Reach me: **[LinkedIn](https://www.linkedin.com/in/honey-sharma-228451249)**
-- 📄 Resume: **[View Here](https://drive.google.com/file/d/1C7zHe96yw5km0LsVojZoPeFDagTXquiS/view)**
-
-<br clear="right"/>
-
----
-
-### 🔗 Connect With Me
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/honey-sharma-228451249)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/honey__sharma__02)
-[![Website](https://img.shields.io/badge/Throne8-f5c842?style=for-the-badge&logo=googlechrome&logoColor=black)](https://www.throne8.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/honey9876)
-[![Newsletter](https://img.shields.io/badge/TechSparks-f5c842?style=for-the-badge&logo=substack&logoColor=black)](https://www.throne8.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=F5C842&center=true&vCenter=true&width=760&lines=Building+India's+AI-First+Networking+Layer+%F0%9F%91%91;Verified+Trust+%C2%B7+Signal-Based+Connections+%F0%9F%94%90;MERN+%C2%B7+NestJS+%C2%B7+AWS+%C2%B7+Kubernetes+%E2%98%81%EF%B8%8F;Currently%3A+Bhopal+%E2%86%92+Building+in+Public+%F0%9F%9A%80" alt="Typing SVG" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/●-live%20building-b57bee?style=flat-square&labelColor=0a0c10" />
+<img src="https://komarev.com/ghpvc/?username=honey9876&label=views&color=0a0c10&style=flat-square&labelColor=f5c842" />
+<img src="https://img.shields.io/github/followers/honey9876?label=followers&style=flat-square&color=0a0c10&labelColor=f5c842" />
+<img src="https://img.shields.io/badge/LinkedIn-7.6K-0a0c10?style=flat-square&labelColor=0A66C2" />
+
+</div>
+
+<br/>
+
+<table width="100%">
+<tr>
+<td width="60%" valign="top">
+
+### 👑 `about.throne8()`
+
+```yaml
+role:        Co-Founder & Product/Backend Lead
+company:     Throne8 (Thronet Technology Pvt. Ltd.)
+mission:     AI-first professional networking, built on
+             verified trust — not vanity metrics.
+focus:
+  - Verified Trust Systems & signal-based connections
+  - Mentorship Engine — clarity, execution, accountability
+  - AI + Blockchain powered career infrastructure
+newsletter:  TechSparks — 1,691+ subscribers
+location:    Bhopal, Madhya Pradesh, India
+education:   B.Tech CS — Oriental Group of Institutes
+```
+
+</td>
+<td width="40%" valign="top" align="center">
+
+<img src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### ⚡ `connect --with=honey`
+
+<a href="https://linkedin.com/in/honey-sharma-228451249"><img src="https://img.shields.io/badge/LinkedIn-0a0c10?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://instagram.com/honey__sharma__02"><img src="https://img.shields.io/badge/Instagram-0a0c10?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+<a href="https://www.throne8.com"><img src="https://img.shields.io/badge/Throne8.com-0a0c10?style=for-the-badge&logo=googlechrome&logoColor=f5c842" /></a>
+<a href="https://github.com/honey9876"><img src="https://img.shields.io/badge/GitHub-0a0c10?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
 
 </div>
 
 ---
 
-### 🛠️ Tech Stack
+<details open>
+<summary><h3>🛠️ &nbsp;<code>stack.json</code></h3></summary>
 
-**Frontend**
+<br/>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+<table width="100%">
+<tr>
+<td valign="top" width="25%">
 
-**Backend**
+**`frontend/`**
+<br/>
+![React](https://img.shields.io/badge/-React-0a0c10?style=flat-square&logo=react)
+![Next](https://img.shields.io/badge/-Next.js-0a0c10?style=flat-square&logo=nextdotjs)
+![TS](https://img.shields.io/badge/-TypeScript-0a0c10?style=flat-square&logo=typescript)
+![Tailwind](https://img.shields.io/badge/-Tailwind-0a0c10?style=flat-square&logo=tailwindcss)
+![Redux](https://img.shields.io/badge/-Redux-0a0c10?style=flat-square&logo=redux)
 
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+</td>
+<td valign="top" width="25%">
 
-**DevOps & Cloud**
+**`backend/`**
+<br/>
+![Node](https://img.shields.io/badge/-Node.js-0a0c10?style=flat-square&logo=node.js)
+![Nest](https://img.shields.io/badge/-NestJS-0a0c10?style=flat-square&logo=nestjs)
+![Express](https://img.shields.io/badge/-Express-0a0c10?style=flat-square&logo=express)
+![Mongo](https://img.shields.io/badge/-MongoDB-0a0c10?style=flat-square&logo=mongodb)
+![Redis](https://img.shields.io/badge/-Redis-0a0c10?style=flat-square&logo=redis)
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Nginx](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+</td>
+<td valign="top" width="25%">
 
-**AI & Web3**
+**`infra/`**
+<br/>
+![AWS](https://img.shields.io/badge/-AWS-0a0c10?style=flat-square&logo=amazonaws)
+![Docker](https://img.shields.io/badge/-Docker-0a0c10?style=flat-square&logo=docker)
+![K8s](https://img.shields.io/badge/-Kubernetes-0a0c10?style=flat-square&logo=kubernetes)
+![Terraform](https://img.shields.io/badge/-Terraform-0a0c10?style=flat-square&logo=terraform)
+![Nginx](https://img.shields.io/badge/-Nginx-0a0c10?style=flat-square&logo=nginx)
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
+</td>
+<td valign="top" width="25%">
 
-**Tools**
+**`ai_web3/`**
+<br/>
+![TF](https://img.shields.io/badge/-TensorFlow-0a0c10?style=flat-square&logo=tensorflow)
+![OpenAI](https://img.shields.io/badge/-OpenAI-0a0c10?style=flat-square&logo=openai)
+![ETH](https://img.shields.io/badge/-Ethereum-0a0c10?style=flat-square&logo=ethereum)
+![Git](https://img.shields.io/badge/-Git-0a0c10?style=flat-square&logo=git)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+</td>
+</tr>
+</table>
+
+</details>
 
 ---
 
-### 🚀 Featured Projects
+<details open>
+<summary><h3>🚀 &nbsp;<code>projects --list</code></h3></summary>
 
-| 🏷️ Project | 📝 Description | 🔧 Stack |
-|:-----------|:--------------|:---------|
-| 👑 **[Throne8 Platform](https://www.throne8.com)** | India's AI-First professional networking platform with verified trust systems & mentorship engine | NestJS · AWS · MongoDB · AI/ML · Blockchain |
-| 📧 **Email Application** | Scalable email platform with real-time UI and optimized API flows | React · Redux Toolkit · Axios · Tailwind · Vite |
-| 📌 **Booking Application** | Secure service booking system with authentication & role handling | MERN · JWT · REST APIs |
-| 📰 **TechSparks Newsletter** | Weekly tech insights — 1,691+ subscribers on LinkedIn | Content Strategy · Growth |
+<br/>
+
+<table width="100%">
+<tr><th align="left">module</th><th align="left">description</th><th align="left">stack</th></tr>
+<tr><td>👑 <a href="https://www.throne8.com"><b>throne8-core</b></a></td><td>AI-first networking platform · verified trust · mentorship engine</td><td><code>NestJS · AWS · Mongo · AI · Blockchain</code></td></tr>
+<tr><td>📧 <b>mail-service</b></td><td>Scalable email platform, real-time UI, optimized API flows</td><td><code>React · Redux · Axios · Vite</code></td></tr>
+<tr><td>📌 <b>booking-engine</b></td><td>Secure service booking with auth & role handling</td><td><code>MERN · JWT · REST</code></td></tr>
+<tr><td>📰 <b>techsparks</b></td><td>Weekly tech insights · 1,691+ subscribers</td><td><code>Content · Growth</code></td></tr>
+</table>
+
+</details>
 
 ---
 
-### 💼 Experience
+### 📅 `git log --founder`
 
 ```text
-👑  Co-Founder — Throne8 (Thronet Technology Pvt. Ltd.)
-    📅  Feb 2025 – Present  |  📍 Bhopal, India  |  On-site
-    ✦  Leading product, backend architecture & AI-driven networking systems
-    ✦  Building verified profiles, signal-based connections & outcome-focused networking
-    ✦  Driving GTM strategy, partnerships & community-led growth
+* feb 2025   Co-Founder @ Throne8 (Thronet Technology Pvt. Ltd.) — Bhopal, IN
+  │  ✦ Leading product, backend architecture & AI-driven networking systems
+  │  ✦ Building verified profiles, signal-based connections, outcome-first UX
+  │  ✦ Driving GTM, partnerships & community-led growth
+  ▼
+* ongoing    Publishing TechSparks — weekly newsletter, 1.6K+ readers
 ```
 
 ---
 
-### 📊 GitHub Stats
-
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=honey9876&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&icon_color=b57bee&text_color=e8ecf4" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=honey9876&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&text_color=e8ecf4" />
+### 📊 `stats.render()`
 
-</div>
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=honey9876&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&icon_color=b57bee&text_color=e8ecf4&hide_rank=false" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=honey9876&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&text_color=e8ecf4" />
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=honey9876&theme=tokyonight&hide_border=true&background=0a0c10&ring=f5c842&fire=b57bee&currStreakLabel=f5c842)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
+[![streak](https://streak-stats.demolab.com?user=honey9876&theme=tokyonight&hide_border=true&background=0a0c10&ring=f5c842&fire=b57bee&currStreakLabel=f5c842)](https://git.io/streak-stats)
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=honey9876&theme=tokyo-night&hide_border=true&bg_color=0a0c10&color=f5c842&line=b57bee&point=ffffff" width="95%"/>
 
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-![snake gif](https://github.com/honey9876/honey9876/blob/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
+![snake](https://github.com/honey9876/honey9876/blob/output/github-contribution-grid-snake-dark.svg)
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=honey9876&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
@@ -162,43 +182,18 @@
 
 ---
 
-### 📈 Throne8 — 2025 Highlights
-
-| 🏷️ | Highlight |
-|:---:|:----------|
-| 🧠 | **Mentorship Engine** — Career clarity, execution & accountability system |
-| 🤝 | **Trust-Led Networking** — Verified profiles & signal-based connections |
-| 💡 | **Developer Education** — Git/GitHub guides for early-stage developers |
-| 🚀 | **Career Infrastructure** — Solving direction, exposure & execution gaps |
-| 🌱 | **Founder-Led Growth** — Building in public with security-first mindset |
-
----
-
-### 🧩 Skills
-
-`Entrepreneurship` `Product Strategy` `Startup Leadership` `Backend Architecture`  
-`DevOps & Cloud (AWS)` `Go-to-Market Strategy` `System Design` `Microservices`  
-`REST APIs` `AI Foundations` `Blockchain Concepts` `Business Development`  
-`MERN Stack` `MEAN Stack` `CI/CD Pipelines` `Leadership` `Communication`
-
----
-
-### 💬 Quote
-
-> "Build things people trust — everything else is just marketing."
-
----
-
-### 🤝 Let's Collaborate
-
-Open to conversations on **AI-first products, networking platforms, startup building, and technical partnerships.** Drop a message on LinkedIn or check out **[Throne8](https://www.throne8.com)**.
-
----
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=fadeIn" width="100%"/>
+### 💭 `>_`
 
-<sub>⚡ Thanks for stopping by — star ⭐ Throne8 if you like what we're building!</sub>
+<sub>"Build things people trust — everything else is just marketing."</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/status-open%20to%20collabs-0a0c10?style=for-the-badge&labelColor=f5c842&color=0a0c10" />
+
+<sub>Open to conversations on AI-first products, networking platforms & technical partnerships.</sub>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,50:1a1025,100:0a0c10&height=120&section=footer&animation=twinkling" width="100%"/>

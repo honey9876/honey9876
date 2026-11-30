@@ -1,6 +1,0 @@
-# stack.yml
-
-frontend: [React, Next.js, TypeScript, Tailwind, Redux]
-backend:  [Node.js, NestJS, Express, MongoDB, Redis]
-infra:    [AWS, Docker, Kubernetes, Terraform, Nginx]
-ai_web3:  [TensorFlow, OpenAI, Ethereum]

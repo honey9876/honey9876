@@ -1,54 +1,44 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,50:1a1025,100:0a0c10&height=230&section=header&text=Honey%20Sharma&fontSize=62&fontColor=f5c842&fontAlignY=38&animation=fadeIn&desc=Co-Founder%20%40%20Throne8%20%7C%20Building%20India's%20Trust%20Layer&descSize=17&descAlignY=60&descColor=b57bee" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:0d1f0d&height=240&section=header&text=Honey%20Sharma&fontSize=60&fontColor=00ff6a&fontAlignY=40&animation=twinkling&desc=root%40throne8%3A~%23%20building%20India's%20trust%20layer&descSize=18&descAlignY=62&descColor=7dffb0" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=F5C842&center=true&vCenter=true&width=700&lines=AI-first+professional+networking;Verified+trust.+Signal-based+connections.;MERN+%C2%B7+NestJS+%C2%B7+AWS+%C2%B7+Kubernetes;Shipping+Throne8+in+public" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=00FF6A&background=00000000&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+Honey+Sharma;%24+role+%E2%86%92+Co-Founder+%40+Throne8;%24+focus+%E2%86%92+verified+trust+%2B+AI+networking;%24+status+%E2%86%92+shipping+in+public" alt="typing" />
 
 <br/>
 
-[![Throne8](https://img.shields.io/badge/throne8.com-f5c842?style=for-the-badge&logo=googlechrome&logoColor=0a0c10)](https://www.throne8.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-0a0c10?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/honey-sharma-228451249)
-[![Instagram](https://img.shields.io/badge/instagram-0a0c10?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/honey__sharma__02)
-[![GitHub](https://img.shields.io/badge/github-0a0c10?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/honey9876)
+[![Throne8](https://img.shields.io/badge/throne8.com-00ff6a?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://www.throne8.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin-000000?style=for-the-badge&logo=linkedin&logoColor=00ff6a)](https://linkedin.com/in/honey-sharma-228451249)
+[![Instagram](https://img.shields.io/badge/instagram-000000?style=for-the-badge&logo=instagram&logoColor=00ff6a)](https://instagram.com/honey__sharma__02)
+[![GitHub](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=00ff6a)](https://github.com/honey9876)
 
 </div>
 
 <br/>
 
-## About
+```bash
+honey@throne8:~$ cat about.txt
 
-```ts
-// founder.ts
-
-class Founder {
-  name     = "Honey Sharma";
-  role     = ["Co-Founder", "Product Lead", "Backend Lead"];
-  company  = "Throne8 (Thronet Technology Pvt. Ltd.)";
-  location = "Bhopal, India";
-  degree   = "B.Tech CS, Oriental Group of Institutes";
-
-  mission(): string {
-    return "AI-first networking built on verified trust, not vanity metrics.";
-  }
-
-  focus = [
-    "verified trust systems",
-    "signal-based connections",
-    "mentorship engine: clarity, execution, accountability",
-    "AI + blockchain career infrastructure",
-  ];
-
-  status = "shipping Throne8 in public";
-  openTo = ["collabs", "AI-first products", "technical partnerships"];
-}
+Name      : Honey Sharma
+Role      : Co-Founder | Product Lead | Backend Lead
+Company   : Throne8 (Thronet Technology Pvt. Ltd.)
+Location  : Bhopal, India
+Education : B.Tech CS, Oriental Group of Institutes
+Mission   : AI-first networking built on verified trust, not vanity metrics.
+Status    : shipping Throne8 in public
+Open to   : collabs, AI-first products, technical partnerships
 ```
 
-<br/>
+```bash
+honey@throne8:~$ ls ./focus
 
-## Tech Stack
+verified-trust-systems/
+signal-based-connections/
+mentorship-engine/          # clarity, execution, accountability
+ai-blockchain-career-infra/
+```
 
-```yaml
-# stack.yml
+```bash
+honey@throne8:~$ cat stack.yml
 
 frontend: [React, Next.js, TypeScript, Tailwind, Redux]
 backend:  [Node.js, NestJS, Express, MongoDB, Redis]
@@ -62,44 +52,20 @@ ai_web3:  [TensorFlow, OpenAI, Ethereum]
 
 </div>
 
-<br/>
+```bash
+honey@throne8:~$ ls ./projects
 
-## Projects
-
-```json
-{
-  "projects": [
-    {
-      "name": "throne8-core",
-      "about": "AI-first networking platform, verified trust, mentorship engine",
-      "stack": ["NestJS", "AWS", "MongoDB", "AI", "Blockchain"],
-      "link": "https://www.throne8.com"
-    },
-    {
-      "name": "mail-service",
-      "about": "Scalable email platform with real-time UI and optimized API flows",
-      "stack": ["React", "Redux", "Axios", "Vite"]
-    },
-    {
-      "name": "booking-engine",
-      "about": "Secure service booking with auth and role handling",
-      "stack": ["MERN", "JWT", "REST"]
-    },
-    {
-      "name": "techsparks",
-      "about": "Weekly tech newsletter",
-      "subscribers": "1,691+"
-    }
-  ]
-}
+throne8-core/     AI-first networking platform, verified trust, mentorship engine
+                  [NestJS, AWS, MongoDB, AI, Blockchain]  https://www.throne8.com
+mail-service/     Scalable email platform, real-time UI, optimized API flows
+                  [React, Redux, Axios, Vite]
+booking-engine/   Secure service booking with auth and role handling
+                  [MERN, JWT, REST]
+techsparks/       Weekly tech newsletter, 1,691+ subscribers
 ```
 
-<br/>
-
-## Experience
-
 ```bash
-$ git log --founder --oneline
+honey@throne8:~$ git log --founder --oneline
 
 feb 2025  Co-Founder @ Throne8, Bhopal
           + leading product, backend architecture, AI-driven networking
@@ -108,27 +74,23 @@ feb 2025  Co-Founder @ Throne8, Bhopal
 ongoing   Publishing TechSparks, weekly newsletter, 1.6K+ readers
 ```
 
-<br/>
-
-## GitHub Stats
-
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=honey9876&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&icon_color=b57bee&text_color=e8ecf4" alt="stats" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=honey9876&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&text_color=e8ecf4" alt="top languages" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=honey9876&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=00ff6a&icon_color=00ff6a&text_color=c9d1d9" alt="stats" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=honey9876&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=00ff6a&text_color=c9d1d9" alt="top languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=honey9876&theme=tokyonight&hide_border=true&background=0a0c10&ring=f5c842&fire=b57bee&currStreakLabel=f5c842&sideLabels=e8ecf4&currStreakNum=e8ecf4&sideNums=e8ecf4&dates=8b93a7" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=honey9876&theme=dark&hide_border=true&background=000000&ring=00ff6a&fire=00ff6a&currStreakLabel=00ff6a" alt="streak" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=honey9876&bg_color=0a0c10&color=f5c842&line=b57bee&point=ffffff&area=true&area_color=b57bee&hide_border=true" alt="activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=honey9876&bg_color=000000&color=00ff6a&line=00ff6a&point=ffffff&area=true&area_color=00ff6a&hide_border=true" alt="activity graph" />
 
-<br/><br/>
+<br/>
 
 <sub>"Build things people trust. Everything else is just marketing."</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,50:1a1025,100:0a0c10&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:0d1f0d&height=90&section=footer" width="100%"/>

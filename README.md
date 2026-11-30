@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,50:1a1025,100:0a0c10&height=230&section=header&text=Honey%20Sharma&fontSize=62&fontColor=f5c842&fontAlignY=38&animation=fadeIn&desc=Co-Founder%20%40%20Throne8%20%7C%20Building%20India's%20Trust%20Layer&descSize=17&descAlignY=60&descColor=b57bee" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=F5C842&center=true&vCenter=true&width=700&lines=AI-first+professional+networking;Verified+trust.+Signal-based+connections.;MERN+%C2%B7+NestJS+%C2%B7+AWS+%C2%B7+Kubernetes" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=F5C842&center=true&vCenter=true&width=700&lines=AI-first+professional+networking;Verified+trust.+Signal-based+connections.;MERN+%C2%B7+NestJS+%C2%B7+AWS+%C2%B7+Kubernetes;Shipping+Throne8+in+public" alt="typing" />
 
 <br/>
 
@@ -14,6 +14,8 @@
 </div>
 
 <br/>
+
+## About
 
 ```ts
 // founder.ts
@@ -43,6 +45,8 @@ class Founder {
 
 <br/>
 
+## Tech Stack
+
 ```yaml
 # stack.yml
 
@@ -54,25 +58,13 @@ ai_web3:  [TensorFlow, OpenAI, Ethereum]
 
 <div align="center">
 
-![React](https://img.shields.io/badge/-React-0a0c10?style=flat-square&logo=react)
-![Next](https://img.shields.io/badge/-Next.js-0a0c10?style=flat-square&logo=nextdotjs)
-![TS](https://img.shields.io/badge/-TypeScript-0a0c10?style=flat-square&logo=typescript)
-![Tailwind](https://img.shields.io/badge/-Tailwind-0a0c10?style=flat-square&logo=tailwindcss)
-![Node](https://img.shields.io/badge/-Node.js-0a0c10?style=flat-square&logo=node.js)
-![Nest](https://img.shields.io/badge/-NestJS-0a0c10?style=flat-square&logo=nestjs)
-![Mongo](https://img.shields.io/badge/-MongoDB-0a0c10?style=flat-square&logo=mongodb)
-![Redis](https://img.shields.io/badge/-Redis-0a0c10?style=flat-square&logo=redis)
-![AWS](https://img.shields.io/badge/-AWS-0a0c10?style=flat-square&logo=amazonaws)
-![Docker](https://img.shields.io/badge/-Docker-0a0c10?style=flat-square&logo=docker)
-![K8s](https://img.shields.io/badge/-Kubernetes-0a0c10?style=flat-square&logo=kubernetes)
-![Terraform](https://img.shields.io/badge/-Terraform-0a0c10?style=flat-square&logo=terraform)
-![TF](https://img.shields.io/badge/-TensorFlow-0a0c10?style=flat-square&logo=tensorflow)
-![OpenAI](https://img.shields.io/badge/-OpenAI-0a0c10?style=flat-square&logo=openai)
-![ETH](https://img.shields.io/badge/-Ethereum-0a0c10?style=flat-square&logo=ethereum)
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,redux,nodejs,nestjs,express,mongodb,redis,aws,docker,kubernetes,terraform,nginx,tensorflow,ethereum,git&theme=dark&perline=9" alt="tech stack" />
 
 </div>
 
 <br/>
+
+## Projects
 
 ```json
 {
@@ -104,6 +96,8 @@ ai_web3:  [TensorFlow, OpenAI, Ethereum]
 
 <br/>
 
+## Experience
+
 ```bash
 $ git log --founder --oneline
 
@@ -114,10 +108,22 @@ feb 2025  Co-Founder @ Throne8, Bhopal
 ongoing   Publishing TechSparks, weekly newsletter, 1.6K+ readers
 ```
 
+<br/>
+
+## GitHub Stats
+
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=honey9876&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&icon_color=b57bee&text_color=e8ecf4" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=honey9876&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&text_color=e8ecf4" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=honey9876&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&icon_color=b57bee&text_color=e8ecf4" alt="stats" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=honey9876&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=f5c842&text_color=e8ecf4" alt="top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=honey9876&theme=tokyonight&hide_border=true&background=0a0c10&ring=f5c842&fire=b57bee&currStreakLabel=f5c842&sideLabels=e8ecf4&currStreakNum=e8ecf4&sideNums=e8ecf4&dates=8b93a7" alt="streak" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=honey9876&bg_color=0a0c10&color=f5c842&line=b57bee&point=ffffff&area=true&area_color=b57bee&hide_border=true" alt="activity graph" />
 
 <br/><br/>
 
